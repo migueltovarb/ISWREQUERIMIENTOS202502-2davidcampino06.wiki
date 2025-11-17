@@ -7,9 +7,7 @@
 
 ### **Programa:** Ingeniería de Software – Universidad Cooperativa de Colombia, Campus Pasto.
 
-### Este repositorio contiene la documentación completa del Sistema de Gestión de Citas Médicas (SGCM), una solución diseñada para administrar de forma eficiente la programación, modificación y cancelación de citas entre pacientes y profesionales de la salud.
-### El software permite la gestión integral de usuarios (pacientes, médicos y administradores), la consulta de disponibilidad por especialidad y fecha, el agendamiento de citas, la administración de horarios médicos y el envío automatizado de recordatorios y notificaciones.
-### Toda la documentación se encuentra organizada siguiendo las fases formales de la Especificación de Requisitos de Software (SRS).
+### Este repositorio contiene la documentación completa del Sistema de Gestión de Citas Médicas (SGCM), una solución diseñada para administrar de forma eficiente la programación, modificación y cancelación de citas entre pacientes y profesionales de la salud. El software permite la gestión integral de usuarios (pacientes, médicos y administradores), la consulta de disponibilidad por especialidad y fecha, el agendamiento de citas, la administración de horarios médicos y el envío automatizado de recordatorios y notificaciones. Toda la documentación se encuentra organizada siguiendo las fases formales de la Especificación de Requisitos de Software (SRS).
 
 
 ## Resumen del Sistema
