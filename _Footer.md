@@ -13,7 +13,7 @@
 ## Resumen del Sistema
 
 ### El Sistema de Gestión de Citas Médicas (SGCM) es una aplicación web orientada a optimizar la interacción entre pacientes, médicos y administradores dentro de una institución de salud.
-### El sistema permite a los pacientes registrarse, autenticarse, consultar disponibilidad médica y programar sus citas de manera sencilla y segura.
-### Los médicos pueden administrar sus horarios, actualizar su agenda y visualizar las citas agendadas.
-### El administrador puede gestionar información de usuarios, disponibilidad y configuración general del sistema.
-### El SGCM incorpora mecanismos de autenticación, validación de horarios, control de permisos según rol y trazabilidad de las operaciones críticas para garantizar la seguridad, integridad y consistencia de los datos administrados.
+El sistema permite a los pacientes registrarse, autenticarse, consultar disponibilidad médica y programar sus citas de manera sencilla y segura.
+Los médicos pueden administrar sus horarios, actualizar su agenda y visualizar las citas agendadas.
+El administrador puede gestionar información de usuarios, disponibilidad y configuración general del sistema.
+El SGCM incorpora mecanismos de autenticación, validación de horarios, control de permisos según rol y trazabilidad de las operaciones críticas para garantizar la seguridad, integridad y consistencia de los datos administrados.
